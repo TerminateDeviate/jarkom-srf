@@ -1,0 +1,14 @@
+C:\Users\user\Stuff\Coding\DOTNET\FileTransfer\TcpFileClient\bin\Debug\net6.0-windows\TcpFileClient.exe
+C:\Users\user\Stuff\Coding\DOTNET\FileTransfer\TcpFileClient\bin\Debug\net6.0-windows\TcpFileClient.deps.json
+C:\Users\user\Stuff\Coding\DOTNET\FileTransfer\TcpFileClient\bin\Debug\net6.0-windows\TcpFileClient.runtimeconfig.json
+C:\Users\user\Stuff\Coding\DOTNET\FileTransfer\TcpFileClient\bin\Debug\net6.0-windows\TcpFileClient.dll
+C:\Users\user\Stuff\Coding\DOTNET\FileTransfer\TcpFileClient\bin\Debug\net6.0-windows\TcpFileClient.pdb
+C:\Users\user\Stuff\Coding\DOTNET\FileTransfer\TcpFileClient\obj\Debug\net6.0-windows\TcpFileClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Stuff\Coding\DOTNET\FileTransfer\TcpFileClient\obj\Debug\net6.0-windows\TcpFileClient.AssemblyInfoInputs.cache
+C:\Users\user\Stuff\Coding\DOTNET\FileTransfer\TcpFileClient\obj\Debug\net6.0-windows\TcpFileClient.AssemblyInfo.cs
+C:\Users\user\Stuff\Coding\DOTNET\FileTransfer\TcpFileClient\obj\Debug\net6.0-windows\TcpFileClient.csproj.CoreCompileInputs.cache
+C:\Users\user\Stuff\Coding\DOTNET\FileTransfer\TcpFileClient\obj\Debug\net6.0-windows\TcpFileClient.dll
+C:\Users\user\Stuff\Coding\DOTNET\FileTransfer\TcpFileClient\obj\Debug\net6.0-windows\refint\TcpFileClient.dll
+C:\Users\user\Stuff\Coding\DOTNET\FileTransfer\TcpFileClient\obj\Debug\net6.0-windows\TcpFileClient.pdb
+C:\Users\user\Stuff\Coding\DOTNET\FileTransfer\TcpFileClient\obj\Debug\net6.0-windows\TcpFileClient.genruntimeconfig.cache
+C:\Users\user\Stuff\Coding\DOTNET\FileTransfer\TcpFileClient\obj\Debug\net6.0-windows\ref\TcpFileClient.dll
